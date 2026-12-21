@@ -1,0 +1,41 @@
+buena       → (conformes, incompletas, violaciones) = (1, 0, 0)
+failure     → (conformes, incompletas, violaciones) = (1, 0, 0)
+incompleta  → (conformes, incompletas, violaciones) = (0, 1, 0)
+rol falso   → (conformes, incompletas, violaciones) = (0, 0, 1)
+sin cfp     → (conformes, incompletas, violaciones) = (0, 0, 1)
+
+========== 2009-03 ==========
+  tendencia  conf 0.80  {'liquidez': 20, 'oro': 40, 'bonos': 40}
+             «Los activos de renta variable muestran una tendencia bajista severa, mientras que los bonos, el oro y la liquidez presentan un impulso positivo, por l»
+  riesgo     conf 0.85  {'acc_desarr': 10, 'acc_eeuu': 30, 'oro': 15, 'acc_emerg': 5, 'bonos': 30, 'liquidez': 10}
+             «Dada la alta volatilidad y las caídas significativas en renta variable, propongo una cartera diversificada que prioriza activos defensivos (bonos y li»
+  valoracion conf 0.70  {'acc_eeuu': 50, 'oro': 5, 'acc_desarr': 15, 'bonos': 20, 'acc_emerg': 10}
+             «Con la renta variable en niveles de valoración razonables (percentil 40) y tipos de interés históricamente bajos, favorezco la renta variable para cap»
+  desacuerdo entre analistas: 27 puntos
+  [votacion    ] decisión {'acc_eeuu': 30, 'acc_desarr': 10, 'acc_emerg': 5, 'bonos': 30, 'oro': 15, 'liquidez': 10}
+                 mensajes ['cfp:tendencia', 'propose:tendencia', 'cfp:riesgo', 'propose:riesgo', 'cfp:valoracion', 'propose:valoracion', 'accept_proposal:tendencia', 'accept_proposal:riesgo', 'accept_proposal:valoracion']
+                 conformes 3, violaciones 0, llamadas LLM 6 (0 de caché), tokens 4678
+  [confianza   ] decisión {'acc_eeuu': 26, 'acc_desarr': 8, 'acc_emerg': 5, 'bonos': 30, 'oro': 21, 'liquidez': 10}
+                 mensajes ['cfp:tendencia', 'propose:tendencia', 'cfp:riesgo', 'propose:riesgo', 'cfp:valoracion', 'propose:valoracion', 'accept_proposal:tendencia', 'accept_proposal:riesgo', 'accept_proposal:valoracion']
+                 conformes 3, violaciones 0, llamadas LLM 6 (6 de caché), tokens 4678
+  [contract_net] decisión {'acc_eeuu': 30, 'acc_desarr': 10, 'acc_emerg': 5, 'bonos': 30, 'oro': 15, 'liquidez': 10}
+                 mensajes ['cfp:tendencia', 'propose:tendencia', 'cfp:riesgo', 'propose:riesgo', 'cfp:valoracion', 'propose:valoracion', 'reject_proposal:tendencia', 'accept_proposal:riesgo', 'reject_proposal:valoracion']
+                 conformes 3, violaciones 0, llamadas LLM 6 (6 de caché), tokens 4678
+
+========== 2026-11 ==========
+  tendencia  conf 0.80  {'acc_desarr': 40, 'acc_eeuu': 60}
+             «La renta variable (A y B) muestra un impulso positivo tanto en rentabilidad anual como en tendencia, mientras que el resto de activos presentan debili»
+  riesgo     conf 0.80  {'oro': 5, 'liquidez': 10, 'acc_desarr': 20, 'bonos': 15, 'acc_eeuu': 40, 'acc_emerg': 10}
+             «Dada la alta volatilidad y las caídas significativas en activos de riesgo (C, E) y bonos (D), priorizo la estabilidad de A y B para el crecimiento a l»
+  valoracion conf 0.70  {'acc_desarr': 10, 'acc_emerg': 10, 'bonos': 40, 'oro': 5, 'liquidez': 5, 'acc_eeuu': 30}
+             «Ante una renta variable en máximos históricos de valoración, reduzco exposición a renta variable y aumento bonos, que ofrecen un rendimiento atractivo»
+  desacuerdo entre analistas: 23 puntos
+  [votacion    ] decisión {'acc_eeuu': 42, 'acc_desarr': 21, 'acc_emerg': 11, 'bonos': 16, 'oro': 5, 'liquidez': 5}
+                 mensajes ['cfp:tendencia', 'propose:tendencia', 'cfp:riesgo', 'propose:riesgo', 'cfp:valoracion', 'propose:valoracion', 'accept_proposal:tendencia', 'accept_proposal:riesgo', 'accept_proposal:valoracion']
+                 conformes 3, violaciones 0, llamadas LLM 6 (3 de caché), tokens 4644
+  [confianza   ] decisión {'acc_eeuu': 44, 'acc_desarr': 24, 'acc_emerg': 7, 'bonos': 17, 'oro': 3, 'liquidez': 5}
+                 mensajes ['cfp:tendencia', 'propose:tendencia', 'cfp:riesgo', 'propose:riesgo', 'cfp:valoracion', 'propose:valoracion', 'accept_proposal:tendencia', 'accept_proposal:riesgo', 'accept_proposal:valoracion']
+                 conformes 3, violaciones 0, llamadas LLM 6 (6 de caché), tokens 4644
+  [contract_net] decisión {'acc_eeuu': 60, 'acc_desarr': 40}
+                 mensajes ['cfp:tendencia', 'propose:tendencia', 'cfp:riesgo', 'propose:riesgo', 'cfp:valoracion', 'propose:valoracion', 'accept_proposal:tendencia', 'reject_proposal:riesgo', 'reject_proposal:valoracion']
+                 conformes 3, violaciones 0, llamadas LLM 6 (6 de caché), tokens 4644
